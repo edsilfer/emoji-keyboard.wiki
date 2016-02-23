@@ -7,6 +7,9 @@
 # <a name="get-library"></a>Obtaining the library
 
 # <a name="emoji-layout"></a>Emoji Layout
+<p align="center">
+<img src="https://github.com/instachat/emoji-library/blob/master/showcase/emojilayout.gif" align="center">
+</p>
 
 # <a name="telegram-panel"></a>Telegram Panel
 <img src="https://github.com/instachat/emoji-library/blob/master/showcase/telegram_panel.jpg" alt="Telegram Panel" width="350px"/>
