@@ -20,7 +20,7 @@ The component Telegram Panel provides an implementation of the bottom panel of T
      android:layout_alignParentBottom="true"/>
 ```
 
-* Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```java AppCompatActivity```);
+* Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```AppCompatActivity```);
 
 * Implement the interface ```TelegramPanelEventListener``` - it will provide the fololowing methods (which are self-explanatory):
 
@@ -55,7 +55,7 @@ The component Whats App Panel provides an implementation of the bottom panel of 
     android:layout_alignParentBottom="true"/>
 ```
 
-* Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```java AppCompatActivity```);
+* Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```AppCompatActivity```);
 
 * Implement the interface ```WhatsAppPanelEventListener``` - it will provide the fololowing methods (which are self-explanatory):
 
