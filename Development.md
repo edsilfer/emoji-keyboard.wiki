@@ -8,6 +8,6 @@
 
 # <a name="telegram-panel"></a>Telegram Panel
 
-# <a name="whatsapp-panel"></a>WhatApp Panel
+# <a name="whatsapp-panel"></a>Whats App Panel
 
 # <a name="emoji-layout"></a>Emoji Layout
