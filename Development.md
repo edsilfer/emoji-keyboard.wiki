@@ -6,8 +6,64 @@
 
 # <a name="get-library"></a>Obtaining the library
 
+# <a name="emoji-layout"></a>Emoji Layout
+
 # <a name="telegram-panel"></a>Telegram Panel
+The component Telegram Panel provides an implementation of the bottom panel of Telegram App. In order to add this feature to your app, follow the steps below:
+
+* Add the below snippet to your layout.xml file:
+```xml
+<br.com.instachat.emojilibrary.model.layout.TelegramPanel
+     android:id="@+id/bottompanel"
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:layout_alignParentBottom="true"/>
+```
+
+* Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```java AppCompatActivity```);
+
+* Implement the interface ```TelegramPanelEventListener``` - it will provide the fololowing methods (which are self-explanatory):
+
+```java 
+@Override
+public void onAttachClicked() {
+    // ATTACH ICON CLICKED
+}
+
+@Override
+public void onMicClicked() {
+    // MIC ICON CLICKED
+}
+
+@Override
+public void onSendClicked() {
+    // SEND ICON CLICKED
+}
+```
+
+* Create and initialize the following member: ```private TelegramPanel mBottomPanel = new TelegramPanel(this, this);``` - passing the ```EmojiCompatActivity``` and the ```TelegramPanelEventListener```;
 
 # <a name="whatsapp-panel"></a>Whats App Panel
+The component Telegram Panel provides an implementation of the bottom panel of Whats App. In order to add this feature to your app, follow the steps below:
 
-# <a name="emoji-layout"></a>Emoji Layout
+* Add the below snippet to your layout.xml file:
+```xml
+<br.com.instachat.emojilibrary.model.layout.WhatsAppPanel
+    android:id="@+id/bottompanel"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_alignParentBottom="true"/>
+```
+
+* Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```java AppCompatActivity```);
+
+* Implement the interface ```WhatsAppPanelEventListener``` - it will provide the fololowing methods (which are self-explanatory):
+
+```java 
+@Override
+public void onSendClicked() {
+    // ON SEND CLICKED
+}
+```
+
+* Create and initialize the following member: ```private WhatsAppPanel mBottomPanel; = new WhatsAppPanel (this, this);``` - passing the ```EmojiCompatActivity``` and the ```WhatsAppPanelEventListener```;
