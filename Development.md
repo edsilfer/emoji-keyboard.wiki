@@ -9,6 +9,8 @@
 # <a name="emoji-layout"></a>Emoji Layout
 
 # <a name="telegram-panel"></a>Telegram Panel
+<img src="https://github.com/instachat/emoji-library/blob/master/showcase/telegram_panel.jpg" alt="Telegram Panel" width="350px"/>
+
 The component Telegram Panel provides an implementation of the bottom panel of Telegram application. In order to add this feature to your app, follow the steps below:
 
 * Add the below snippet to your layout.xml file:
@@ -44,6 +46,8 @@ public void onSendClicked() {
 * Create and initialize the following member: ```private TelegramPanel mBottomPanel = new TelegramPanel(this, this);``` - passing the ```EmojiCompatActivity``` and the ```TelegramPanelEventListener```;
 
 # <a name="whatsapp-panel"></a>Whats App Panel
+<img src="https://github.com/instachat/emoji-library/blob/master/showcase/whatsapp_panel.jpg" alt="Whats AppPanel" width="350px"/>
+
 The component Whats App Panel provides an implementation of the bottom panel of WhatsApp application. In order to add this feature to your app, follow the steps below:
 
 * Add the below snippet to your layout.xml file:
