@@ -22,7 +22,7 @@ The component Telegram Panel provides an implementation of the bottom panel of T
 
 * Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```AppCompatActivity```);
 
-* Implement the interface ```TelegramPanelEventListener``` - it will provide the fololowing methods (which are self-explanatory):
+* Implement the interface ```TelegramPanelEventListener``` - it will provide the following methods (which are self-explanatory):
 
 ```java 
 @Override
@@ -57,7 +57,7 @@ The component Whats App Panel provides an implementation of the bottom panel of 
 
 * Make the parent activity descent from ```EmojiCompatActivity``` (which, by its turn, descents from ```AppCompatActivity```);
 
-* Implement the interface ```WhatsAppPanelEventListener``` - it will provide the fololowing methods (which are self-explanatory):
+* Implement the interface ```WhatsAppPanelEventListener``` - it will provide the following methods (which are self-explanatory):
 
 ```java 
 @Override
