@@ -9,7 +9,7 @@
 # <a name="emoji-layout"></a>Emoji Layout
 
 # <a name="telegram-panel"></a>Telegram Panel
-The component Telegram Panel provides an implementation of the bottom panel of Telegram App. In order to add this feature to your app, follow the steps below:
+The component Telegram Panel provides an implementation of the bottom panel of Telegram application. In order to add this feature to your app, follow the steps below:
 
 * Add the below snippet to your layout.xml file:
 ```xml
@@ -44,7 +44,7 @@ public void onSendClicked() {
 * Create and initialize the following member: ```private TelegramPanel mBottomPanel = new TelegramPanel(this, this);``` - passing the ```EmojiCompatActivity``` and the ```TelegramPanelEventListener```;
 
 # <a name="whatsapp-panel"></a>Whats App Panel
-The component Whats App Panel provides an implementation of the bottom panel of Whats App. In order to add this feature to your app, follow the steps below:
+The component Whats App Panel provides an implementation of the bottom panel of WhatsApp application. In order to add this feature to your app, follow the steps below:
 
 * Add the below snippet to your layout.xml file:
 ```xml
