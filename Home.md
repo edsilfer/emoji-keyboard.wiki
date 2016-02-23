@@ -19,6 +19,7 @@ Welcome to the emoji-library wiki!
 * [DrKLO / Telegram](REF5): _Telegram is a messaging app with a focus on speed and security. It’s superfast, simple and free. This repo contains the official source code for Telegram App for Android;_
 * [ogaclejapan/ SmartTabLayout](REF6): _A custom ViewPager title strip which gives continuous feedback to the user when scrolling;_
 * [lopspower / CircularImageView](REF7): _This is an Android project allowing to realize a circular ImageView in the simplest way possible;_
+* [square / picasso](REF8): _A powerful image downloading and caching library for Android;_
 
 # <a name="team-members"></a>Team Members
 * "Fernandes S. Edgar" <fernandes.s.edgar@gmail.com>
@@ -30,6 +31,7 @@ Welcome to the emoji-library wiki!
 * <a name="REF3"></a>[REF3] - https://en.wikipedia.org/wiki/Emoji#In_the_Unicode_Standard
 * <a name="REF4"></a>[REF4] - https://github.com/rockerhieu/emojicon
 * <a name="REF5"></a>[REF5] - https://github.com/DrKLO/Telegram
-* <a name="REF5"></a>[REF6] - https://github.com/ogaclejapan/SmartTabLayout
-* <a name="REF5"></a>[REF7] - https://github.com/lopspower/CircularImageView
+* <a name="REF6"></a>[REF6] - https://github.com/ogaclejapan/SmartTabLayout
+* <a name="REF7"></a>[REF7] - https://github.com/lopspower/CircularImageView
+* <a name="REF8"></a>[REF8] - https://github.com/square/picasso
  
