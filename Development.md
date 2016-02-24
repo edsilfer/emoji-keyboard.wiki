@@ -14,6 +14,33 @@ dependencies {
 ```
 
 # <a name="emoji-layout"></a>Emoji Layout
+It is provived the raw keyboard layout in case the developer need to take control of it. In order to access the raw keyboard, add the snippet below to your layout.xml file:
+
+```xml
+<br.com.instachat.emojilibrary.model.layout.EmojiKeyboardLayout
+    android:layout_width="match_parent"
+    android:layout_height="263dip"/>
+```
+
+_P.S.: 263dip is the height for the soft keyboard with suggestions bar_
+
+In order to receive the layout feedback, it is required to have an instance of ```EmojiEditText```. Below there is a code sample of how to add it:
+
+```xml
+<br.com.instachat.emojilibrary.model.layout.EmojiEditText
+    android:id="@+id/input"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Message"
+    android:singleLine="true"
+    android:textColor="@color/rsc_bottom_panel_accent"
+    android:textSize="18dip"
+    android:theme="@style/TelegramEditText"
+    app:emojiSize="25dip"/>
+```
+
+By last, it is required to notice the layout whom it should provide the feedback, for that use the method ```prepareKeyboard(EmojiCompatActivity activity, EmojiEditText input)``` - (don't forget that your activity should descent of EmojiCompatActivity).
+
 <p align="center">
 <img src="https://github.com/instachat/emoji-library/blob/master/showcase/emojilayout.gif" align="center">
 </p>
