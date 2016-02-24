@@ -5,6 +5,13 @@
 * [Emoji Layout](#emoji-layout)
 
 # <a name="get-library"></a>Obtaining the library
+Android Emoji Library is currently available in JCenter. Use the follow snippet in your gradle.build in order to have it on your project:
+
+```
+dependencies {
+    compile 'br.com.instachat:emoji-library:0.0.1'
+}
+```
 
 # <a name="emoji-layout"></a>Emoji Layout
 <p align="center">
