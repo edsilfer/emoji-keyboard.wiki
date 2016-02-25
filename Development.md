@@ -9,7 +9,7 @@ Android Emoji Library is currently available in JCenter. Use the follow snippet 
 
 ```
 dependencies {
-    compile 'br.com.instachat:emoji-library:0.0.1'
+    compile 'br.com.instachat:emoji-library:0.0.2'
 }
 ```
 
