@@ -3,6 +3,7 @@
 * [Telegram Panel](#telegram-panel)
 * [WhatsApp Panel](#whatsapp-panel)
 * [Emoji Layout](#emoji-layout)
+* [Backlog](#backlog)
 
 # <a name="get-library"></a>Obtaining the library
 Android Emoji Library is currently available in JCenter. Use the follow snippet in your gradle.build in order to have it on your project:
@@ -108,3 +109,6 @@ public void onSendClicked() {
 ```
 
 * Create and initialize the following member: ```private WhatsAppPanel mBottomPanel; = new WhatsAppPanel (this, this);``` - passing the ```EmojiCompatActivity``` and the ```WhatsAppPanelEventListener```;
+
+# <a name="backlog"></a>Backlog
+ * Currently the recents tab of emoji keyboard is under development and shall be soon available;
