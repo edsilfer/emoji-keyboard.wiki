@@ -111,4 +111,4 @@ public void onSendClicked() {
 * Create and initialize the following member: ```private WhatsAppPanel mBottomPanel; = new WhatsAppPanel (this, this);``` - passing the ```EmojiCompatActivity``` and the ```WhatsAppPanelEventListener```;
 
 # <a name="backlog"></a>Backlog
- * Currently the recents tab of emoji keyboard is under development and shall be soon available;
+ * ~~Currently the recents tab of emoji keyboard is under development and shall be soon available;~~
