@@ -10,6 +10,7 @@ repositories {
         url "https://jitpack.io"
     }
 }
+
 implementation 'com.github.edsilfer:emoji-keyboard:1.0.0'
 ```
 
