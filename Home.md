@@ -1,11 +1,5 @@
 Welcome to the emoji-library wiki!
 
-# Table of Contents
-* [Introduction](#intro)
-* [Third Part Libraries and Special Thanks](#third-part-libraries)
-* [Team Members](#team-members)
-* [References](#references)
-
 # <a name="intro"></a>Introduction
 ## Glossary
 * **[Emoji](#REF1)**: Emoji (絵文字えもじ?, Japanese pronunciation: [emodʑi]) are ideograms and smileys used in electronic messages and Web pages.
